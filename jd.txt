@@ -1,0 +1,10 @@
+Bachelor's degree in Computer Science, Information Technology, or a related field.
+Proven experience as a .NET Developer with a focus on EDI development and integration.
+Strong knowledge of the Microsoft Azure cloud platform, including services such as Azure Logic Apps, Functions, and Service Bus.
+In-depth understanding of EDI standards and transaction sets, particularly ANSI X12.
+Proficiency in C# and the .NET Framework or .NET Core.
+Solid experience with SQL Server, including writing complex queries, stored procedures, and performing data analysis.
+Familiarity with communication protocols like AS2 and SFTP for secure file transfer.
+Experience working within Agile methodologies and employing version control systems such as Git and Azure DevOps.
+Excellent problem-solving, analytical, and communication skills.
+

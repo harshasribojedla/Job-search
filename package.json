@@ -1,0 +1,24 @@
+{
+  "name": "job_search_gemini_cli",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.3.1",
+    "fast-xml-parser": "^5.5.9",
+    "groq-sdk": "^1.1.1",
+    "node-fetch": "^3.3.2"
+  },
+  "bin": {
+    "gemini": "./gemini-cli.js",
+    "kiro-analyze": "./kiro-cli.js"
+  }
+}
